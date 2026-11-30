@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-29T20:05:01.986Z",
+  "lastUpdated": "2026-11-30T06:55:48.673Z",
   "count": 30,
   "news": [
     {
       "id": 1,
       "provider": "GCP",
       "title": "November 27, 2026",
-      "desc": "Managed Service for Apache Spark Feature Private Preview: Managed Service for Apache Spark on GKE v2 Run fully managed Apache Spark workloads natively on your...",
+      "desc": "Google Cloud Contact Center as a Service Announcement Google Cloud CCaaS 6.38 We've released version 6.38 of Google Cloud CCaaS. The timing of the update to...",
       "date": "Nov 27, 2026",
       "tag": "Compute",
       "link": "https://docs.cloud.google.com/release-notes#November_27_2026"
