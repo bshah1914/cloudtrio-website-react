@@ -1,9 +1,18 @@
 {
-  "lastUpdated": "2026-12-08T17:50:46.946Z",
+  "lastUpdated": "2026-12-09T03:24:08.017Z",
   "count": 30,
   "news": [
     {
       "id": 1,
+      "provider": "GCP",
+      "title": "December 08, 2026",
+      "desc": "AlloyDB for PostgreSQL Feature Private Service Connect is now the default private IP connectivity option when you create an AlloyDB for PostgreSQL cluster in...",
+      "date": "Dec 8, 2026",
+      "tag": "Compute",
+      "link": "https://docs.cloud.google.com/release-notes#December_08_2026"
+    },
+    {
+      "id": 2,
       "provider": "GCP",
       "title": "December 07, 2026",
       "desc": "Agent Registry Feature Customer-managed encryption keys (CMEK) for standalone skills in Agent Registry are generally available (GA). You can protect skill...",
@@ -12,7 +21,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_07_2026"
     },
     {
-      "id": 2,
+      "id": 3,
       "provider": "GCP",
       "title": "December 06, 2026",
       "desc": "Google SecOps Feature Log Types and Parsers in Content Hub You can now browse, search, and inspect supported log types and parsers (default, custom, and parser...",
@@ -21,7 +30,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_06_2026"
     },
     {
-      "id": 3,
+      "id": 4,
       "provider": "GCP",
       "title": "December 04, 2026",
       "desc": "Apigee hybrid Announcement v1.15.12 On December 4, 2026, we released an updated version of the Apigee hybrid software, v1.15.12. For information about...",
@@ -30,7 +39,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_04_2026"
     },
     {
-      "id": 4,
+      "id": 5,
       "provider": "GCP",
       "title": "December 03, 2026",
       "desc": "Agent Platform Workbench Deprecated Gemini CLI removed from Agent Platform Workbench images The legacy Gemini CLI and its JupyterLab launcher extension have...",
@@ -39,7 +48,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_03_2026"
     },
     {
-      "id": 5,
+      "id": 6,
       "provider": "Azure",
       "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
       "desc": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post...",
@@ -48,7 +57,7 @@
       "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/"
     },
     {
-      "id": 6,
+      "id": 7,
       "provider": "AWS",
       "title": "AWS helps agents do more with your data",
       "desc": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI...",
@@ -57,7 +66,7 @@
       "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/"
     },
     {
-      "id": 7,
+      "id": 8,
       "provider": "GCP",
       "title": "December 02, 2026",
       "desc": "API Gateway Feature API Gateway agent skills API Gateway agent skills are available in the public google/skills repository: api-gateway-openapi-spec-authoring,...",
@@ -66,7 +75,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_02_2026"
     },
     {
-      "id": 8,
+      "id": 9,
       "provider": "AWS",
       "title": "AWS builds for more ambitious agents",
       "desc": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with...",
@@ -75,7 +84,7 @@
       "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
     },
     {
-      "id": 9,
+      "id": 10,
       "provider": "AWS",
       "title": "AWS is making a higher standard of security possible",
       "desc": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF...",
@@ -84,7 +93,7 @@
       "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/"
     },
     {
-      "id": 10,
+      "id": 11,
       "provider": "GCP",
       "title": "December 01, 2026",
       "desc": "Agent Platform Workbench Change 20261201-2230-rc0 Release Change 20261201-2230-rc0 Release Change Installed latest packages from upstream dependencies. Change...",
@@ -93,7 +102,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_01_2026"
     },
     {
-      "id": 11,
+      "id": 12,
       "provider": "AWS",
       "title": "AWS builds new paths from idea to app for developers",
       "desc": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for...",
@@ -102,7 +111,7 @@
       "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/"
     },
     {
-      "id": 12,
+      "id": 13,
       "provider": "GCP",
       "title": "November 30, 2026",
       "desc": "Agent Platform Workbench Change 20261130-2130-rc0 Release Change Installed latest packages from upstream dependencies. Change The Dataproc JupyterLab plugin is...",
@@ -111,16 +120,16 @@
       "link": "https://docs.cloud.google.com/release-notes#November_30_2026"
     },
     {
-      "id": 13,
+      "id": 14,
       "provider": "GCP",
       "title": "November 27, 2026",
-      "desc": "Google Cloud Contact Center as a Service Announcement Google Cloud CCaaS 6.38 We've released version 6.38 of Google Cloud CCaaS. The timing of the update to...",
+      "desc": "Database Center Feature Database Center supports Memorystore for Valkey (Preview) with the following capabilities: Resource inventory monitoring, including...",
       "date": "Nov 27, 2026",
       "tag": "Compute",
       "link": "https://docs.cloud.google.com/release-notes#November_27_2026"
     },
     {
-      "id": 14,
+      "id": 15,
       "provider": "GCP",
       "title": "November 26, 2026",
       "desc": "Gemini Other Bug fixes in VS Code Various bug fixes and minor product enhancements. Managed Service for Apache Airflow Feature Agentic upgrade check is...",
@@ -129,7 +138,7 @@
       "link": "https://docs.cloud.google.com/release-notes#November_26_2026"
     },
     {
-      "id": 15,
+      "id": 16,
       "provider": "GCP",
       "title": "November 25, 2026",
       "desc": "BigQuery Feature You can use cross-cloud connections to query data in AWS, Azure, and Salesforce Data 360 from all BigQuery regions with more feature...",
@@ -138,7 +147,7 @@
       "link": "https://docs.cloud.google.com/release-notes#November_25_2026"
     },
     {
-      "id": 16,
+      "id": 17,
       "provider": "AWS",
       "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
       "desc": "Some limits shape architecture more than any feature does. AWS Lambda launched in 2014 with a 60-second timeout, moved to 5 minutes in 2015 and to 15 minutes...",
@@ -147,7 +156,7 @@
       "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/"
     },
     {
-      "id": 17,
+      "id": 18,
       "provider": "GCP",
       "title": "November 24, 2026",
       "desc": "Apigee hybrid Announcement v1.15.11 On November 24, 2026, we released an updated version of the Apigee hybrid software, v1.15.11. For information about...",
@@ -156,7 +165,7 @@
       "link": "https://docs.cloud.google.com/release-notes#November_24_2026"
     },
     {
-      "id": 18,
+      "id": 19,
       "provider": "GCP",
       "title": "November 23, 2026",
       "desc": "Apigee Edge for Public Cloud Announcement Released Edge Microgateway 3.3.13. Component Version microgateway 3.3.13 plugins 3.3.9 edgeauth 3.2.2 To upgrade,...",
@@ -165,7 +174,7 @@
       "link": "https://docs.cloud.google.com/release-notes#November_23_2026"
     },
     {
-      "id": 19,
+      "id": 20,
       "provider": "GCP",
       "title": "November 21, 2026",
       "desc": "App Engine flexible environment PHP Security The following runtime language contains important security updates: PHP 8.2 and later: 8.2.36, 8.3.37, 8.4.28,...",
@@ -174,7 +183,7 @@
       "link": "https://docs.cloud.google.com/release-notes#November_21_2026"
     },
     {
-      "id": 20,
+      "id": 21,
       "provider": "GCP",
       "title": "November 20, 2026",
       "desc": "Apigee hybrid Announcement v1.17.5 On November 20, 2026 we released an updated version of the Apigee hybrid software, v1.17.5. For information about upgrading,...",
@@ -183,7 +192,7 @@
       "link": "https://docs.cloud.google.com/release-notes#November_20_2026"
     },
     {
-      "id": 21,
+      "id": 22,
       "provider": "GCP",
       "title": "November 19, 2026",
       "desc": "Agent Registry Feature Agent Registry supports Model Context Protocol (MCP) tool protocol-level metadata, including Identity-Aware Proxy (IAP) policy hints for...",
@@ -192,7 +201,7 @@
       "link": "https://docs.cloud.google.com/release-notes#November_19_2026"
     },
     {
-      "id": 22,
+      "id": 23,
       "provider": "AWS",
       "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
       "desc": "AWS Lambda now supports GPU instances (G-series) for Event Functions running on Lambda Managed Instances, enabling serverless GPU workloads like machine...",
@@ -201,7 +210,7 @@
       "link": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/"
     },
     {
-      "id": 23,
+      "id": 24,
       "provider": "GCP",
       "title": "November 18, 2026",
       "desc": "API Gateway Feature Model routers can route to Google API endpoints on different hosts A model router can now reference Google API backends on different hosts,...",
@@ -210,7 +219,7 @@
       "link": "https://docs.cloud.google.com/release-notes#November_18_2026"
     },
     {
-      "id": 24,
+      "id": 25,
       "provider": "Azure",
       "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
       "desc": "Our new integrations let AI agents reason across Oracle’s business-critical data. The post Microsoft and Oracle bring agentic AI into flow of enterprise work...",
@@ -219,7 +228,7 @@
       "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/"
     },
     {
-      "id": 25,
+      "id": 26,
       "provider": "Azure",
       "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
       "desc": "At Microsoft Ignite 2026, we’ll showcase what’s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered system. By tuning...",
@@ -228,7 +237,7 @@
       "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/"
     },
     {
-      "id": 26,
+      "id": 27,
       "provider": "Azure",
       "title": "Microsoft Ignite 2026: What&#8217;s new in Azure, the platform purpose-built for AI",
       "desc": "At Microsoft Ignite, we're sharing what's new across every layer of the platform. New capabilities spanning compute, storage, and networking let you run AI at...",
@@ -237,7 +246,7 @@
       "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/"
     },
     {
-      "id": 27,
+      "id": 28,
       "provider": "Azure",
       "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
       "desc": "Azure Cobalt 200 VMs bring improved performance and efficiency to cloud-native applications, databases, developer tools, and agentic AI workloads. The post...",
@@ -246,7 +255,7 @@
       "link": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/"
     },
     {
-      "id": 28,
+      "id": 29,
       "provider": "Azure",
       "title": "Continuous improvement comes to Microsoft Foundry",
       "desc": "Discover how continuous improvement in Microsoft Foundry helps organizations evaluate, optimize, and improve agents over time while keeping teams in control....",
@@ -255,22 +264,13 @@
       "link": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/"
     },
     {
-      "id": 29,
+      "id": 30,
       "provider": "Azure",
       "title": "Introducing the new Microsoft IQ: Putting your organization&#8217;s intelligence to work in every agent",
       "desc": "Today, we are announcing Microsoft IQ, the enterprise context management platform that helps organizations create their own IQ. What sets an organization apart...",
       "date": "Nov 17, 2026",
       "tag": "AI",
       "link": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/"
-    },
-    {
-      "id": 30,
-      "provider": "AWS",
-      "title": "Four Continents, Four New AWS Heroes: Closing Out 2026",
-      "desc": "As AWS re:Invent is around the corner, we’re proud to recognize a new group of AWS Heroes. Every Hero finds their own way to give back, whether through sharing...",
-      "date": "Nov 17, 2026",
-      "tag": "Analytics",
-      "link": "https://aws.amazon.com/blogs/aws/four-continents-four-new-aws-heroes-closing-out-2026/"
     }
   ]
 }
