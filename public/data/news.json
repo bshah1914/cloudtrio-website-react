@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T23:50:27.697Z",
+  "lastUpdated": "2026-12-17T05:02:09.398Z",
   "count": 30,
   "news": [
     {
@@ -15,7 +15,7 @@
       "id": 2,
       "provider": "GCP",
       "title": "December 15, 2026",
-      "desc": "Access Approval Feature Cluster Director is generally available (GA). Apigee API hub Feature Semantic cache and Model Armor metrics on the AI performance...",
+      "desc": "Access Approval Feature Cluster Director is generally available (GA). Access Transparency Feature Cluster Director is generally available (GA). Apigee API hub...",
       "date": "Dec 15, 2026",
       "tag": "Compute",
       "link": "https://docs.cloud.google.com/release-notes#December_15_2026"
