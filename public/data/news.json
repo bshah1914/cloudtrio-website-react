@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T21:52:53.734Z",
+  "lastUpdated": "2026-12-18T04:29:17.322Z",
   "count": 30,
   "news": [
     {
@@ -15,7 +15,7 @@
       "id": 2,
       "provider": "GCP",
       "title": "December 17, 2026",
-      "desc": "AlloyDB for PostgreSQL Feature AlloyDB for PostgreSQL supports the Z4D machine series, which uses AMD EPYC Turin processors with DDR5 memory and locally...",
+      "desc": "Agent Assist Feature Agent Assist offers sentiment analysis version 4 in General Availability (GA). Sentiment analysis v4 uses Gemini 3.5 Flash Lite to provide...",
       "date": "Dec 17, 2026",
       "tag": "Compute",
       "link": "https://docs.cloud.google.com/release-notes#December_17_2026"
