@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-22T13:40:11.645Z",
+  "lastUpdated": "2026-12-22T22:49:29.352Z",
   "count": 30,
   "news": [
     {
       "id": 1,
-      "provider": "Azure",
-      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
-      "desc": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry:...",
-      "date": "Dec 21, 2026",
-      "tag": "AI",
-      "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/"
+      "provider": "GCP",
+      "title": "December 22, 2026",
+      "desc": "AlloyDB for PostgreSQL Feature Optimized AI functions in AlloyDB for PostgreSQL are generally available (GA) with the following updates: Online (blocking)...",
+      "date": "Dec 22, 2026",
+      "tag": "Compute",
+      "link": "https://docs.cloud.google.com/release-notes#December_22_2026"
     },
     {
       "id": 2,
       "provider": "GCP",
       "title": "December 21, 2026",
-      "desc": "AlloyDB for PostgreSQL Feature Optimized AI functions in AlloyDB for PostgreSQL are generally available (GA) with the following updates: Online (blocking)...",
+      "desc": "App Engine flexible environment Node.js Security The following runtime language contains important security updates: Node.js 26: 26.15.1 Take immediate action...",
       "date": "Dec 21, 2026",
       "tag": "Compute",
       "link": "https://docs.cloud.google.com/release-notes#December_21_2026"
