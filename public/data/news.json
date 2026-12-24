@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-23T22:39:44.395Z",
+  "lastUpdated": "2026-12-24T05:20:06.632Z",
   "count": 30,
   "news": [
     {
       "id": 1,
       "provider": "GCP",
       "title": "December 23, 2026",
-      "desc": "Cloud Data Fusion Feature Cloud Data Fusion version 6.11.2 is generally available (GA) and fixes critical security vulnerabilities. For upgrade instructions,...",
+      "desc": "Apigee hybrid Announcement v1.17.9 On December 23, 2026, we released an updated version of the Apigee hybrid software, v1.17.9. For information about...",
       "date": "Dec 23, 2026",
       "tag": "Compute",
       "link": "https://docs.cloud.google.com/release-notes#December_23_2026"
