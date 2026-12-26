@@ -1,9 +1,18 @@
 {
-  "lastUpdated": "2026-12-26T05:00:56.856Z",
+  "lastUpdated": "2026-12-26T12:37:25.562Z",
   "count": 30,
   "news": [
     {
       "id": 1,
+      "provider": "GCP",
+      "title": "December 24, 2026",
+      "desc": "Managed Service for Apache Spark Announcement New Managed Service for Apache Spark (formerly Dataproc on Compute Engine) subminor cluster image versions:...",
+      "date": "Dec 24, 2026",
+      "tag": "Compute",
+      "link": "https://docs.cloud.google.com/release-notes#December_24_2026"
+    },
+    {
+      "id": 2,
       "provider": "GCP",
       "title": "December 23, 2026",
       "desc": "Apigee hybrid Announcement v1.17.9 On December 23, 2026, we released an updated version of the Apigee hybrid software, v1.17.9. For information about...",
@@ -12,7 +21,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_23_2026"
     },
     {
-      "id": 2,
+      "id": 3,
       "provider": "GCP",
       "title": "December 22, 2026",
       "desc": "AlloyDB for PostgreSQL Feature Optimized AI functions in AlloyDB for PostgreSQL are generally available (GA) with the following updates: Online (blocking)...",
@@ -21,7 +30,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_22_2026"
     },
     {
-      "id": 3,
+      "id": 4,
       "provider": "Azure",
       "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
       "desc": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry:...",
@@ -30,7 +39,7 @@
       "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/"
     },
     {
-      "id": 4,
+      "id": 5,
       "provider": "GCP",
       "title": "December 21, 2026",
       "desc": "App Engine flexible environment Node.js Security The following runtime language contains important security updates: Node.js 26: 26.15.1 Take immediate action...",
@@ -39,7 +48,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_21_2026"
     },
     {
-      "id": 5,
+      "id": 6,
       "provider": "GCP",
       "title": "December 19, 2026",
       "desc": "Dataproc Metastore Security Google Cloud addressed CVE-2026-85269, an unauthenticated remote code execution vulnerability in Dataproc Metastore versions 2.3.6...",
@@ -48,7 +57,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_19_2026"
     },
     {
-      "id": 6,
+      "id": 7,
       "provider": "Azure",
       "title": "Strengthening security through modernization",
       "desc": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that...",
@@ -57,7 +66,7 @@
       "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/"
     },
     {
-      "id": 7,
+      "id": 8,
       "provider": "GCP",
       "title": "December 18, 2026",
       "desc": "AI Hypercomputer Feature Preview: Before you create Flex-start virtual machine (VM) instances, you can view real-time resource availability and estimated wait...",
@@ -66,7 +75,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_18_2026"
     },
     {
-      "id": 8,
+      "id": 9,
       "provider": "Azure",
       "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
       "desc": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft...",
@@ -75,7 +84,7 @@
       "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/"
     },
     {
-      "id": 9,
+      "id": 10,
       "provider": "GCP",
       "title": "December 17, 2026",
       "desc": "Agent Assist Feature Agent Assist offers sentiment analysis version 4 in General Availability (GA). Sentiment analysis v4 uses Gemini 3.5 Flash Lite to provide...",
@@ -84,7 +93,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_17_2026"
     },
     {
-      "id": 10,
+      "id": 11,
       "provider": "Azure",
       "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
       "desc": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every...",
@@ -93,7 +102,7 @@
       "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/"
     },
     {
-      "id": 11,
+      "id": 12,
       "provider": "GCP",
       "title": "December 16, 2026",
       "desc": "AlloyDB for PostgreSQL Feature Database server compatibility with PostgreSQL version 19 is available in Preview. You can create AlloyDB clusters with...",
@@ -102,7 +111,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_16_2026"
     },
     {
-      "id": 12,
+      "id": 13,
       "provider": "GCP",
       "title": "December 15, 2026",
       "desc": "Access Approval Feature Cluster Director is generally available (GA). Access Transparency Feature Cluster Director is generally available (GA). Apigee API hub...",
@@ -111,7 +120,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_15_2026"
     },
     {
-      "id": 13,
+      "id": 14,
       "provider": "Azure",
       "title": "The path from AI spend to AI value runs through your infrastructure",
       "desc": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment. The post The path from AI spend to AI value runs...",
@@ -120,7 +129,7 @@
       "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/"
     },
     {
-      "id": 14,
+      "id": 15,
       "provider": "AWS",
       "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
       "desc": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let...",
@@ -129,7 +138,7 @@
       "link": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/"
     },
     {
-      "id": 15,
+      "id": 16,
       "provider": "GCP",
       "title": "December 14, 2026",
       "desc": "API Gateway Feature Post-quantum key exchange for connections to backends API Gateway is rolling out hybrid post-quantum key exchange (X25519MLKEM768) on TLS...",
@@ -138,7 +147,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_14_2026"
     },
     {
-      "id": 16,
+      "id": 17,
       "provider": "GCP",
       "title": "December 13, 2026",
       "desc": "Agent Platform Workbench Change 20261213-2230-rc0 Release Change 20261213-2230-rc0 Release Change Installed latest packages from upstream dependencies. Change...",
@@ -147,7 +156,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_13_2026"
     },
     {
-      "id": 17,
+      "id": 18,
       "provider": "GCP",
       "title": "December 12, 2026",
       "desc": "Security Command Center Change Security Command Center enforces an update throttle limit of 1 update every 15 seconds per finding ID to maintain system...",
@@ -156,7 +165,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_12_2026"
     },
     {
-      "id": 18,
+      "id": 19,
       "provider": "GCP",
       "title": "December 11, 2026",
       "desc": "Apigee API hub Feature Specification generation in API hub (Preview) API hub now supports specification generation under the Specification boost add-on,...",
@@ -165,7 +174,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_11_2026"
     },
     {
-      "id": 19,
+      "id": 20,
       "provider": "GCP",
       "title": "December 10, 2026",
       "desc": "AlloyDB for PostgreSQL Feature You can estimate the peak memory required to build a Scalable Nearest Neighbors (ScaNN) index in AlloyDB for PostgreSQL by...",
@@ -174,7 +183,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_10_2026"
     },
     {
-      "id": 20,
+      "id": 21,
       "provider": "Azure",
       "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
       "desc": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to...",
@@ -183,7 +192,7 @@
       "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/"
     },
     {
-      "id": 21,
+      "id": 22,
       "provider": "GCP",
       "title": "December 09, 2026",
       "desc": "Apigee hybrid Announcement v1.16.16 On December 9, 2026, we released an updated version of the Apigee hybrid software, v1.16.16. For information about...",
@@ -192,7 +201,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_09_2026"
     },
     {
-      "id": 22,
+      "id": 23,
       "provider": "GCP",
       "title": "December 08, 2026",
       "desc": "AlloyDB for PostgreSQL Feature Private Service Connect is now the default private IP connectivity option when you create an AlloyDB for PostgreSQL cluster in...",
@@ -201,7 +210,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_08_2026"
     },
     {
-      "id": 23,
+      "id": 24,
       "provider": "GCP",
       "title": "December 07, 2026",
       "desc": "Agent Registry Feature Customer-managed encryption keys (CMEK) for standalone skills in Agent Registry are generally available (GA). You can protect skill...",
@@ -210,7 +219,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_07_2026"
     },
     {
-      "id": 24,
+      "id": 25,
       "provider": "GCP",
       "title": "December 06, 2026",
       "desc": "Google SecOps Feature Log Types and Parsers in Content Hub This feature is in public preview. You can now browse, search, and inspect supported log types and...",
@@ -219,7 +228,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_06_2026"
     },
     {
-      "id": 25,
+      "id": 26,
       "provider": "GCP",
       "title": "December 05, 2026",
       "desc": "Gemini Enterprise Feature Gemini Enterprise: Oracle NetSuite data store The Oracle NetSuite data store is generally available (GA) in Gemini Enterprise. You...",
@@ -228,7 +237,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_05_2026"
     },
     {
-      "id": 26,
+      "id": 27,
       "provider": "GCP",
       "title": "December 04, 2026",
       "desc": "Apigee hybrid Announcement v1.15.12 On December 4, 2026, we released an updated version of the Apigee hybrid software, v1.15.12. For information about...",
@@ -237,7 +246,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_04_2026"
     },
     {
-      "id": 27,
+      "id": 28,
       "provider": "GCP",
       "title": "December 03, 2026",
       "desc": "Agent Platform Workbench Deprecated Gemini CLI removed from Agent Platform Workbench images The legacy Gemini CLI and its JupyterLab launcher extension have...",
@@ -246,7 +255,7 @@
       "link": "https://docs.cloud.google.com/release-notes#December_03_2026"
     },
     {
-      "id": 28,
+      "id": 29,
       "provider": "Azure",
       "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
       "desc": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue. The post...",
@@ -255,22 +264,13 @@
       "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/"
     },
     {
-      "id": 29,
+      "id": 30,
       "provider": "AWS",
       "title": "AWS helps agents do more with your data",
       "desc": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI...",
       "date": "Dec 2, 2026",
       "tag": "Storage",
       "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/"
-    },
-    {
-      "id": 30,
-      "provider": "GCP",
-      "title": "December 02, 2026",
-      "desc": "API Gateway Feature API Gateway agent skills API Gateway agent skills are available in the public google/skills repository: api-gateway-openapi-spec-authoring,...",
-      "date": "Dec 2, 2026",
-      "tag": "Compute",
-      "link": "https://docs.cloud.google.com/release-notes#December_02_2026"
     }
   ]
 }
