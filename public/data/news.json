@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T05:29:14.747Z",
+  "lastUpdated": "2026-12-30T13:50:03.990Z",
   "count": 30,
   "news": [
     {
@@ -8,7 +8,7 @@
       "title": "December 29, 2026",
       "desc": "Firestore in Datastore mode Feature Requests tags are available for Datastore. These tags let you attach custom tags to database requests. You can then use...",
       "date": "Dec 29, 2026",
-      "tag": "AI",
+      "tag": "Storage",
       "link": "https://docs.cloud.google.com/release-notes#December_29_2026"
     },
     {
