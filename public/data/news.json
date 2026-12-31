@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-31T05:30:14.960Z",
+  "lastUpdated": "2026-12-31T14:01:15.363Z",
   "count": 30,
   "news": [
     {
       "id": 1,
       "provider": "GCP",
       "title": "December 30, 2026",
-      "desc": "Google SecOps Deprecated SecOps Labs reaching end of life SecOps Labs is reaching end of life and will no longer be available after January 11, 2027. Knowledge...",
+      "desc": "Apigee hybrid Announcement v1.17.10 On December 30, 2026, we released an updated version of the Apigee hybrid software, v1.17.10. For information about...",
       "date": "Dec 30, 2026",
-      "tag": "AI",
+      "tag": "Security",
       "link": "https://docs.cloud.google.com/release-notes#December_30_2026"
     },
     {
